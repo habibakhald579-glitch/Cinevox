@@ -1,0 +1,290 @@
+.dark-mode{
+    padding: 10px ;
+    width: 70px;
+    background-color: red;
+    border-radius: 8px;
+    border: 2px solidn rgb(239, 145, 145);
+    color: white;
+}
+.col-lg-3{
+    width:250px ;
+    height:250px ;
+    border: 1px solid;
+    border-radius: 8px;
+    transition: 0.5s; 
+    text-align: center;
+}
+.i{
+    font-size: 70px;
+    margin-top: 10px;
+}
+.col-lg-3:hover{
+transform: translateY(-8px); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15)
+}
+.card:hover{
+    transform: translateY(-10px); 
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15)
+}
+.card{
+    width: 400px;
+    text-align: center;
+    margin: 30px;
+    transition: 0.5s;
+}
+.card-img-top{
+  width: 100%;
+  height: 500px; 
+  object-fit: cover; 
+  border-radius: 15px 15px 0 0;
+}
+
+:root {
+    --main-bg: #101010;
+    --section-bg: #191919;
+    --card-bg: #242424;
+
+    --gold: #C6A66B;
+    --gold-hover: #DFC18A;
+
+    --heading: #F5F1E8;
+    --text: #B5B0A6;
+    --border: #38332B;
+}
+
+
+body {
+    background-color: var(--main-bg);
+    color: var(--text);
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--heading);
+}
+
+
+p {
+    color: var(--text);
+}
+
+
+.navbar {
+    background-color: var(--section-bg) !important;
+}
+
+.navbar-brand {
+    color: var(--gold) !important;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: var(--heading) !important;
+}
+
+.navbar .nav-link:hover {
+    color: var(--gold) !important;
+}
+
+
+.navbar .btn-outlines-dark {
+    border: 1px solid var(--gold);
+}
+
+.navbar .btn-outlines-dark .nav-link {
+    color: var(--gold) !important;
+}
+
+
+.navbar .btn-outline-dark {
+    background-color: var(--gold);
+    border: 1px solid var(--gold);
+}
+
+.navbar .btn-outline-dark .nav-link {
+    color: var(--main-bg) !important;
+}
+
+
+.hero-sec {
+    background-color: var(--main-bg);
+        margin-top: 100px;
+
+}
+
+.hero-sec h1 {
+    color: var(--heading);
+}
+
+.hero-sec p {
+    color: var(--text);
+}
+
+.hero-sec button {
+    background-color: var(--gold);
+    color: var(--main-bg);
+    border: 1px solid var(--gold);
+}
+
+.hero-sec button:hover {
+    background-color: var(--gold-hover);
+}
+
+.hero-sec button:last-child {
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+}
+
+
+.categories {
+    background-color: var(--section-bg);
+}
+
+.categories h2,
+.categories h3 {
+    color: var(--heading);
+}
+
+.categories p {
+    color: var(--text);
+}
+
+.categories .i {
+    color: var(--gold);
+}
+
+
+.cards {
+    background-color: var(--main-bg);
+}
+
+.cards .card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+}
+
+.cards .card-title {
+    color: var(--heading);
+}
+
+.cards .card-text,
+.cards .card-body p {
+    color: var(--text);
+}
+
+
+.next {
+    background-color: var(--section-bg);
+}
+
+.next h2,
+.next h3,
+.next h4 {
+    color: var(--heading);
+}
+
+.next p {
+    color: var(--text);
+}
+
+.next i {
+    color: var(--gold);
+}
+
+.next hr {
+    border-color: var(--border);
+}
+
+
+.what {
+    background-color: var(--main-bg);
+}
+
+.what h1,
+.what h4 {
+    color: var(--heading);
+}
+
+.what p {
+    color: var(--text);
+}
+
+
+[class~="net+des"] {
+    background-color: var(--section-bg);
+}
+
+/* Subscription Section */
+
+.subsec {
+    background-color: #191919;
+    padding: 40px 0;
+}
+
+.subsec h3 {
+    color: #F5F1E8;
+}
+
+.subsec input {
+    background-color: #242424;
+    color: #F5F1E8;
+    border: 1px solid #38332B;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.subsec input::placeholder {
+    color: #A9A9A9;
+}
+
+.subsec button {
+    background-color: #C6A66B;
+    color: #101010;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.subsec button:hover {
+    background-color: #DFC18A;
+}
+
+.subsec input::placeholder {
+    color: #77736C;
+}
+
+.subsec button {
+    background-color: var(--main-bg);
+    color: var(--heading);
+    border: 1px solid var(--main-bg);
+    border-radius: 8px;
+}
+
+.subsec button:hover {
+    background-color: var(--card-bg);
+}
+
+
+footer {
+    background-color: var(--main-bg);
+}
+
+footer h3,
+footer h6 {
+    color: var(--heading);
+}
+
+footer p,
+footer li {
+    color: var(--text) !important;
+}
+
+footer li:hover {
+    color: var(--gold) !important;
+}
+
+.card,
+input {
+    border-radius: 8px;
+}
